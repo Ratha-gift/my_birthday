@@ -1,0 +1,15 @@
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+*.log
+
+# Vercel / env
+.vercel
+.env*
+
+# deps (none needed, just in case)
+node_modules/
+
+# single-file build for Telegram
+dist/
