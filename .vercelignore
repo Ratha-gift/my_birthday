@@ -1,3 +1,5 @@
 dist/
 build-single.py
 .gitignore
+prepare-photos.py
+photos-original/

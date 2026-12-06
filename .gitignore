@@ -13,3 +13,4 @@ node_modules/
 
 # single-file build for Telegram
 dist/
+photos-original/
