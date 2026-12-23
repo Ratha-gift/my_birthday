@@ -199,6 +199,7 @@
     text-shadow:0 0 10px var(--red),0 0 28px var(--red);
   }
   .final-title .name{display:block;font-size:1.45em;color:var(--gold);text-shadow:0 0 12px rgba(255,209,102,.8),0 0 30px var(--red)}
+  .final-date{font-family:'Bungee',sans-serif;font-size:clamp(14px,4.2vw,20px);letter-spacing:.25em;color:var(--gold);margin-top:6px;text-shadow:0 0 10px rgba(255,209,102,.7),0 0 24px rgba(255,46,77,.4)}
   .final-sub{font-family:'Great Vibes',cursive;font-size:clamp(30px,9vw,46px);color:#5ef0ac;text-shadow:0 0 14px rgba(25,195,125,.7)}
 
   /* photo viewer */
@@ -316,6 +317,7 @@
   <div class="final-text">
     <div class="final-title">HAPPY BIRTHDAY<span class="name" id="finalName"></span></div>
     <div class="final-sub">&amp; Merry Christmas</div>
+    <div class="final-date" id="finalDate"></div>
   </div>
 </section>
 
@@ -427,6 +429,7 @@ PHOTOS.forEach(src => { const im = new Image(); im.src = src; });
 
 $('#dateText').textContent = CONFIG.date;
 $('#finalName').textContent = CONFIG.name;
+$('#finalDate').textContent = CONFIG.date.split(/[./-]/).join(' . ');
 
 /* ---------- music ---------- */
 let audio = null;
